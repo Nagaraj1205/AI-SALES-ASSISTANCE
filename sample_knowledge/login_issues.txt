@@ -1,0 +1,7 @@
+If a customer cannot log in, first confirm they are using the correct
+company subdomain. Ask them to clear browser cache and cookies, then
+try an incognito/private window. If multi-factor authentication codes
+are not arriving, check that their phone number or authenticator app
+is correctly registered. Most login issues resolve after a cache clear
+and re-authentication. Escalate to Tier 2 only if the issue persists
+after these steps.

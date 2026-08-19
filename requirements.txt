@@ -1,0 +1,4 @@
+# Optional -- only needed for live LLM mode.
+# The project runs fully in mock mode with zero dependencies.
+openai>=1.30.0
+Flask>=3.0.0

@@ -1,0 +1,5 @@
+To connect a third-party integration, the customer needs admin
+permissions on both systems. Generate an API key from Settings >
+Integrations, then paste it into the target system's connection
+screen. Common failure: expired or revoked API keys -- ask the
+customer to regenerate a fresh key if the connection test fails.

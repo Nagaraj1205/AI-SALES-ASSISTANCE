@@ -1,0 +1,5 @@
+Billing cycles run monthly on the customer's original signup date.
+Refunds for annual plans are prorated and processed within 5-7
+business days. If a customer disputes a charge, verify the invoice
+in the billing portal before offering any credit. Discounts cannot
+be applied retroactively to past invoices.

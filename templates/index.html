@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Sales Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <h1>AI Sales Assistant</h1>
+        <p class="mode">Mode: <strong>{{ llm_mode }}</strong></p>
+        <div class="quick-actions">
+          <button class="secondary" id="demoBtn">Run Demo</button>
+          <button class="ghost" id="clearBtn">Clear Chat</button>
+        </div>
+        <div class="prompt-list">
+          <h3>Try these</h3>
+          <button class="prompt-chip" data-prompt="Qualify the lead">Qualify the lead</button>
+          <button class="prompt-chip" data-prompt="What is the status of the opportunity?">Opportunity status</button>
+          <button class="prompt-chip" data-prompt="Draft a follow-up email to Jordan Lee">Follow-up email</button>
+          <button class="prompt-chip" data-prompt="I cannot log in to my account">Case issue</button>
+          <button class="prompt-chip" data-prompt="Give me a pipeline health report">Pipeline report</button>
+        </div>
+      </aside>
+
+      <main class="chat-panel">
+        <div class="chat-header">
+          <div>
+            <h2>Sales Concierge</h2>
+          </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite">
+          <div class="message assistant">
+            <div class="message-bubble">
+              Hi! I can qualify leads, manage opportunities, draft follow-up emails,
+              deflect support cases, and report on pipeline health. What would you like help with?
+            </div>
+          </div>
+        </div>
+
+        <form id="chatForm" class="chat-form">
+          <textarea id="messageInput" rows="3" placeholder="Ask about a lead, opportunity, case, or pipeline..." required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
